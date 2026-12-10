@@ -1,0 +1,15 @@
+# Authorized inputs and generated data are never repository content.
+inputs/
+data/
+work/
+.venv/
+private/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.jsonl
+*.csv
+*.csv.gz
+.env
+.env.*
+.DS_Store

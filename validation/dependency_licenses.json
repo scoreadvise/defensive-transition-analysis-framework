@@ -1,0 +1,272 @@
+[
+  {
+    "name": "pexpect",
+    "version": "4.9.0",
+    "license": "ISC license"
+  },
+  {
+    "name": "cloudpickle",
+    "version": "3.1.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "license": "========================="
+  },
+  {
+    "name": "numpy",
+    "version": "2.2.6",
+    "license": "Copyright (c) 2005-2024, NumPy Developers."
+  },
+  {
+    "name": "nest-asyncio",
+    "version": "1.6.0",
+    "license": "BSD"
+  },
+  {
+    "name": "ptyprocess",
+    "version": "0.7.0",
+    "license": "UNKNOWN"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "license": "Apache-2.0 OR BSD-2-Clause"
+  },
+  {
+    "name": "joblib",
+    "version": "1.6.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "scikit-learn",
+    "version": "1.7.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "license": "BSD-2-Clause"
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53",
+    "license": "see upstream license"
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "license": "MIT"
+  },
+  {
+    "name": "pytz",
+    "version": "2026.5",
+    "license": "MIT"
+  },
+  {
+    "name": "nbformat",
+    "version": "5.9.2",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "jsonschema",
+    "version": "4.26.0",
+    "license": "MIT"
+  },
+  {
+    "name": "contourpy",
+    "version": "1.3.3",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "matplotlib-inline",
+    "version": "0.2.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.4",
+    "license": "see upstream license"
+  },
+  {
+    "name": "traitlets",
+    "version": "5.16.1",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "jedi",
+    "version": "0.20.1",
+    "license": "MIT"
+  },
+  {
+    "name": "ipython_pygments_lexers",
+    "version": "1.1.1",
+    "license": "see upstream license"
+  },
+  {
+    "name": "tornado",
+    "version": "6.6",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "stack-data",
+    "version": "0.6.3",
+    "license": "MIT"
+  },
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU"
+  },
+  {
+    "name": "pyzmq",
+    "version": "27.2.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "appnope",
+    "version": "1.0.0",
+    "license": "BSD-2-Clause"
+  },
+  {
+    "name": "scipy",
+    "version": "1.16.3",
+    "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers."
+  },
+  {
+    "name": "jupyter_client",
+    "version": "8.10.0",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "jupyter_core",
+    "version": "5.9.1",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "pure_eval",
+    "version": "0.2.4",
+    "license": "MIT"
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1",
+    "license": "Copyright (c) 2015, matplotlib project"
+  },
+  {
+    "name": "ipykernel",
+    "version": "6.28.0",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0",
+    "license": "MIT"
+  },
+  {
+    "name": "pandas",
+    "version": "2.3.3",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.68.0",
+    "license": "MIT"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.6",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "threadpoolctl",
+    "version": "3.7.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "rpds-py",
+    "version": "2026.9.1",
+    "license": "MIT"
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0",
+    "license": "MIT"
+  },
+  {
+    "name": "executing",
+    "version": "2.3.0",
+    "license": "MIT"
+  },
+  {
+    "name": "debugpy",
+    "version": "1.8.22",
+    "license": "MIT"
+  },
+  {
+    "name": "fastjsonschema",
+    "version": "2.22.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0"
+  },
+  {
+    "name": "asttokens",
+    "version": "3.0.2",
+    "license": "Apache 2.0"
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "nbclient",
+    "version": "0.8.0",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "python-dateutil",
+    "version": "3.0.0",
+    "license": "Dual License"
+  },
+  {
+    "name": "parso",
+    "version": "0.8.7",
+    "license": "MIT"
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.14.0",
+    "license": "MIT"
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "license": "MIT"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "license": "MIT"
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.10.7",
+    "license": "License agreement for matplotlib versions 1.3.0 and later"
+  },
+  {
+    "name": "comm",
+    "version": "0.2.3",
+    "license": "BSD 3-Clause License"
+  },
+  {
+    "name": "ipython",
+    "version": "9.17.1",
+    "license": "BSD-3-Clause"
+  }
+]

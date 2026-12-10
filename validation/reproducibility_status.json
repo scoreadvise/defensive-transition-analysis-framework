@@ -1,0 +1,10 @@
+{
+  "technical_single_match": "PASS",
+  "full_Level3": "PASS on 2026-11-16: fresh CPython 3.11.7 environment, macOS arm64, 20 authorized matches, including stress tests, Transition Reports and team profiles; other platforms untested",
+  "Level2_reference": "PASS; aggregate references now include the two stress-test tables",
+  "publication": "NOT YET PUBLISHED; MIT licence active (copyright 2026 Marco Klaiber); repository creation, video and submission pending",
+  "tracking_illustrations": "README Figure 1 is the selected Transition Report for Brisbane FC vs Adelaide United, 07:24, from public SkillCorner Open Data match 1874553. The caption credits and links the source. The repository owner's staging decision of 2026-11-16 covers this example figure.",
+  "public_data_exports": "none; original inputs and generated data are excluded",
+  "figures_origin": "Figure 2 is from the full 20-match run of 2026-11-16. Figure 1 was redrawn after a label edit using a fresh one-match smoke run and the same validated study group and zone reference.",
+  "figure_label_verification": "PASS on 2026-11-16: all seven smoke checks, same numeric value and reference percentiles, inspected rendered figure. The full-study validation refers to the preceding 20-match run."
+}

@@ -1,0 +1,466 @@
+{
+  "role": "aggregate_validation_only; never an input to calibration, grouping, weighting or outcomes",
+  "counts": {
+    "open_play": 2380,
+    "open2": 2069,
+    "index": 1383,
+    "primary": 1337,
+    "native_valid": 792,
+    "eligible_PP": 2149,
+    "timed_PO": 5351
+  },
+  "tables": {
+    "outcome_blind_thresholds": {
+      "keys": [
+        "window_s",
+        "zone",
+        "feature"
+      ],
+      "fields": [
+        "mean",
+        "sd",
+        "n",
+        "median_cut"
+      ],
+      "rows": [
+        {
+          "window_s": 2.0,
+          "zone": "attacking",
+          "feature": "approach",
+          "mean": 1.520465511497034,
+          "sd": 1.908798168627316,
+          "n": 592,
+          "median_cut": 0.010378885887616
+        },
+        {
+          "window_s": 2.0,
+          "zone": "attacking",
+          "feature": "retreat",
+          "mean": 0.215315315315315,
+          "sd": 0.253859820764896,
+          "n": 592,
+          "median_cut": 0.010378885887616
+        },
+        {
+          "window_s": 2.0,
+          "zone": "middle",
+          "feature": "approach",
+          "mean": 1.62051316553723,
+          "sd": 1.663800203863228,
+          "n": 589,
+          "median_cut": 0.093574056493341
+        },
+        {
+          "window_s": 2.0,
+          "zone": "middle",
+          "feature": "retreat",
+          "mean": 0.336728180781043,
+          "sd": 0.296186852275652,
+          "n": 589,
+          "median_cut": 0.093574056493341
+        },
+        {
+          "window_s": 2.0,
+          "zone": "own",
+          "feature": "approach",
+          "mean": 1.508708615513571,
+          "sd": 1.486476223436044,
+          "n": 202,
+          "median_cut": 0.153434405470701
+        },
+        {
+          "window_s": 2.0,
+          "zone": "own",
+          "feature": "retreat",
+          "mean": 0.274175903728418,
+          "sd": 0.274673043849032,
+          "n": 202,
+          "median_cut": 0.153434405470701
+        }
+      ]
+    },
+    "reported_zone_results": {
+      "keys": [
+        "zone",
+        "endpoint"
+      ],
+      "fields": [
+        "n",
+        "pressure_minus_retreat",
+        "ci_low",
+        "ci_high",
+        "bootstrap_valid_reps"
+      ],
+      "rows": [
+        {
+          "zone": "attacking",
+          "endpoint": "later_progress",
+          "n": 570,
+          "pressure_minus_retreat": -1.627438187750546,
+          "ci_low": -4.141616086062136,
+          "ci_high": 1.189777222312062,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "attacking",
+          "endpoint": "later_regain",
+          "n": 496,
+          "pressure_minus_retreat": 0.033674474107905,
+          "ci_low": -0.044797395417974,
+          "ci_high": 0.111465489406739,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_progress",
+          "n": 579,
+          "pressure_minus_retreat": -4.23675610038203,
+          "ci_low": -5.636343555971381,
+          "ci_high": -2.769642529704574,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_regain",
+          "n": 507,
+          "pressure_minus_retreat": -0.043932415126167,
+          "ci_low": -0.113898255052713,
+          "ci_high": 0.020899720289204,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "own",
+          "endpoint": "later_progress",
+          "n": 188,
+          "pressure_minus_retreat": 1.847818131983138,
+          "ci_low": -0.385162736046116,
+          "ci_high": 4.330554137066349,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "own",
+          "endpoint": "later_regain",
+          "n": 157,
+          "pressure_minus_retreat": -0.042172796739918,
+          "ci_low": -0.167162752902952,
+          "ci_high": 0.116489461838374,
+          "bootstrap_valid_reps": 2000
+        }
+      ]
+    },
+    "common_weighted_comparisons": {
+      "keys": [
+        "zone",
+        "variant",
+        "outcome"
+      ],
+      "fields": [
+        "n",
+        "pressure_minus_retreat",
+        "ci_low",
+        "ci_high",
+        "max_smd",
+        "released"
+      ],
+      "rows": [
+        {
+          "zone": "own",
+          "variant": "original_fixed_weights",
+          "outcome": "later_progress",
+          "n": 124,
+          "pressure_minus_retreat": 1.187497067863349,
+          "ci_low": -2.117851186650345,
+          "ci_high": 4.432849319572846,
+          "max_smd": 0.1825885212098,
+          "released": true
+        },
+        {
+          "zone": "own",
+          "variant": "original_fixed_weights",
+          "outcome": "controlled_progress_2s",
+          "n": 124,
+          "pressure_minus_retreat": -0.484935937939569,
+          "ci_low": -3.086923539449603,
+          "ci_high": 1.918388016771607,
+          "max_smd": 0.1825885212098,
+          "released": true
+        },
+        {
+          "zone": "middle",
+          "variant": "original_fixed_weights",
+          "outcome": "later_progress",
+          "n": 351,
+          "pressure_minus_retreat": -5.26305490421613,
+          "ci_low": -7.675719111751576,
+          "ci_high": -2.714277978842816,
+          "max_smd": 0.15547058403229,
+          "released": true
+        },
+        {
+          "zone": "middle",
+          "variant": "original_fixed_weights",
+          "outcome": "controlled_progress_2s",
+          "n": 351,
+          "pressure_minus_retreat": -5.100860029241543,
+          "ci_low": -7.378202319185601,
+          "ci_high": -2.658439615502758,
+          "max_smd": 0.15547058403229,
+          "released": true
+        },
+        {
+          "zone": "attacking",
+          "variant": "original_fixed_weights",
+          "outcome": "later_progress",
+          "n": 317,
+          "pressure_minus_retreat": -2.015496352891411,
+          "ci_low": -5.571559674934786,
+          "ci_high": 1.798351015800406,
+          "max_smd": 0.156052033373982,
+          "released": true
+        },
+        {
+          "zone": "attacking",
+          "variant": "original_fixed_weights",
+          "outcome": "controlled_progress_2s",
+          "n": 317,
+          "pressure_minus_retreat": -3.34603080634086,
+          "ci_low": -6.407767036418224,
+          "ci_high": -0.213783444189806,
+          "max_smd": 0.156052033373982,
+          "released": true
+        }
+      ]
+    },
+    "zone_contrasts": {
+      "keys": [
+        "contrast"
+      ],
+      "fields": [
+        "difference_m",
+        "pointwise_95_low",
+        "pointwise_95_high",
+        "family95_low",
+        "family95_high",
+        "valid_draws"
+      ],
+      "rows": [
+        {
+          "contrast": "middle_minus_own",
+          "difference_m": -6.084574232365163,
+          "pointwise_95_low": -9.402466813175087,
+          "pointwise_95_high": -3.23682832306455,
+          "family95_low": -9.982165435370515,
+          "family95_high": -2.921815227665099,
+          "valid_draws": 2000
+        },
+        {
+          "contrast": "middle_minus_attacking",
+          "difference_m": -2.609317912631488,
+          "pointwise_95_low": -5.416889073954906,
+          "pointwise_95_high": 0.042962752544046,
+          "family95_low": -5.880080393900475,
+          "family95_high": 0.280084536437634,
+          "valid_draws": 2000
+        }
+      ]
+    },
+    "stress_placebo_contrasts": {
+      "keys": [
+        "zone"
+      ],
+      "fields": [
+        "n",
+        "pressure_minus_retreat",
+        "ci_low",
+        "ci_high",
+        "bootstrap_valid_reps"
+      ],
+      "rows": [
+        {
+          "zone": "own",
+          "n": 183,
+          "pressure_minus_retreat": -4.372035473443933,
+          "ci_low": -6.835797072253715,
+          "ci_high": -1.7596686277677738,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "middle",
+          "n": 566,
+          "pressure_minus_retreat": -2.898405445069545,
+          "ci_low": -4.290063668818121,
+          "ci_high": -1.5903508177414003,
+          "bootstrap_valid_reps": 2000
+        },
+        {
+          "zone": "attacking",
+          "n": 559,
+          "pressure_minus_retreat": -4.143111297805871,
+          "ci_low": -6.021970805000956,
+          "ci_high": -2.597328773399876,
+          "bootstrap_valid_reps": 2000
+        }
+      ]
+    },
+    "stress_placebo_adjusted_contrasts": {
+      "keys": [
+        "zone",
+        "endpoint",
+        "balance_smd_limit"
+      ],
+      "fields": [
+        "n",
+        "released",
+        "pressure_minus_retreat",
+        "ci_low",
+        "ci_high",
+        "endpoint_max_abs_smd"
+      ],
+      "rows": [
+        {
+          "zone": "own",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.2,
+          "n": 174,
+          "released": true,
+          "pressure_minus_retreat": 2.094980029244444,
+          "ci_low": -0.3435275771335457,
+          "ci_high": 4.771929834912681,
+          "endpoint_max_abs_smd": 0.0979709384101559
+        },
+        {
+          "zone": "own",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.1,
+          "n": 174,
+          "released": true,
+          "pressure_minus_retreat": 2.094980029244444,
+          "ci_low": -0.3435275771335457,
+          "ci_high": 4.771929834912681,
+          "endpoint_max_abs_smd": 0.0979709384101559
+        },
+        {
+          "zone": "own",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.2,
+          "n": 145,
+          "released": true,
+          "pressure_minus_retreat": -0.0887138954781048,
+          "ci_low": -0.2098650748476721,
+          "ci_high": 0.0637443694735648,
+          "endpoint_max_abs_smd": 0.1068475697288043
+        },
+        {
+          "zone": "own",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.1,
+          "n": 145,
+          "released": false,
+          "pressure_minus_retreat": null,
+          "ci_low": null,
+          "ci_high": null,
+          "endpoint_max_abs_smd": 0.1068475697288043
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.2,
+          "n": 577,
+          "released": true,
+          "pressure_minus_retreat": -4.184335652635289,
+          "ci_low": -5.501416481924019,
+          "ci_high": -2.712126399155815,
+          "endpoint_max_abs_smd": 0.0473385539389759
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.1,
+          "n": 577,
+          "released": true,
+          "pressure_minus_retreat": -4.184335652635289,
+          "ci_low": -5.501416481924019,
+          "ci_high": -2.712126399155815,
+          "endpoint_max_abs_smd": 0.0473385539389759
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.2,
+          "n": 506,
+          "released": true,
+          "pressure_minus_retreat": -0.0567379899826747,
+          "ci_low": -0.134008056552625,
+          "ci_high": 0.0166809250331837,
+          "endpoint_max_abs_smd": 0.0771995076829635
+        },
+        {
+          "zone": "middle",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.1,
+          "n": 506,
+          "released": true,
+          "pressure_minus_retreat": -0.0567379899826747,
+          "ci_low": -0.134008056552625,
+          "ci_high": 0.0166809250331837,
+          "endpoint_max_abs_smd": 0.0771995076829635
+        },
+        {
+          "zone": "attacking",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.2,
+          "n": 555,
+          "released": true,
+          "pressure_minus_retreat": -1.110808339038833,
+          "ci_low": -3.758308137403304,
+          "ci_high": 1.7996395584667642,
+          "endpoint_max_abs_smd": 0.065357879997997
+        },
+        {
+          "zone": "attacking",
+          "endpoint": "later_progress",
+          "balance_smd_limit": 0.1,
+          "n": 555,
+          "released": true,
+          "pressure_minus_retreat": -1.110808339038833,
+          "ci_low": -3.758308137403304,
+          "ci_high": 1.7996395584667642,
+          "endpoint_max_abs_smd": 0.065357879997997
+        },
+        {
+          "zone": "attacking",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.2,
+          "n": 486,
+          "released": true,
+          "pressure_minus_retreat": 0.053076834990007,
+          "ci_low": -0.0250533016216332,
+          "ci_high": 0.1338844948695712,
+          "endpoint_max_abs_smd": 0.1132122128136226
+        },
+        {
+          "zone": "attacking",
+          "endpoint": "later_regain",
+          "balance_smd_limit": 0.1,
+          "n": 486,
+          "released": false,
+          "pressure_minus_retreat": null,
+          "ci_low": null,
+          "ci_high": null,
+          "endpoint_max_abs_smd": 0.1132122128136226
+        }
+      ]
+    }
+  },
+  "scientific_output_sha256": {
+    "reaction_measurements": "606c05e24362922f8796ce281f778d759b67e6cbbf74cd6a330a761bbb6c6e96",
+    "reaction_index_cases": "a1924a1d3887cfd3c82a43abeac8c74dd76cfdae211ea0c411c57ddaa2746690",
+    "outcome_blind_thresholds": "cd1cc0a47a3484e27e9d8f446f81a0ed67752e969eb1928a42de773c41f15c24",
+    "case_level_outcomes": "4ad5324fb014fa28110614e19c090f9cef92173da8257205d200c4a2fc7597df",
+    "weighted_cases_with_outcomes": "58417c1e513997cafb3b152cfad3e14806ece1f4c60168e05f1019c32409fd12",
+    "reported_zone_results": "e72218c2280867816b5e5b25b16cc5c18b6acfcb91741d86d70f7ddbb1c58940",
+    "native_case_audit": "d531fd19eac591c32269093ed5c63701f8cbc8fe96e935116f203a63c60d992a",
+    "common_weighted_comparisons": "fd48ee1fdb986aeffe870ed63786588b573d46a9eae83c0c50e39b5e10909794",
+    "zone_contrasts": "4c83617f6c98f17e2d525fd7dac33a08d28aba8d0276b1f6c42644bea4ad38b1"
+  }
+}
