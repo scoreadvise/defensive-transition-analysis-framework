@@ -14,6 +14,8 @@
 
 **Figure 1.** Brisbane FC (blue) lose possession to Adelaide United (orange) in midfield at 07:24. The rings identify the initial ball carrier and nearest defender. The ball movement curve starts at the position at the loss, while the **3.8 m** of later advance is measured from the ball position at 2 s. The reaction bars show percentiles within the middle third. Tracking and event data for this illustration come from [SkillCorner Open Data, match 1874553](https://github.com/SkillCorner/opendata/tree/master/data/matches/1874553).
 
+[Watch the Brisbane–Adelaide dashboard replay at 07:24 (MP4)](demo/brisbane-adelaide-0724.mp4). The dashboard shows **0.0 m** of advance under documented opponent control. The Transition Report's **3.8 m** uses all detected ball positions from 2 s onward. The replay is a rendered screen capture.
+
 Use the notebook's `describe_episodes` mode to generate reports for selected losses in authorized matches and compare reaction percentiles with the study reference.
 
 ## From 2,380 losses to a comparable sample
